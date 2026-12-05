@@ -1,0 +1,8 @@
+{
+  "name": "AMDJ CAR - Location de Voiture",
+  "description": "AMDJ CAR car rental agency based in Ouarzazate (Tagmi Jdid, near Afriquia Station) with airport delivery to Marrakech (RAK), Agadir (AGA), Ouarzazate (OZZ), and across Morocco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
